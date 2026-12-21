@@ -1,0 +1,11 @@
+{
+  "id": "demo",
+  "known": [{"viewers": 1000}],
+  "comparables": [{
+    "day_start": "2026-01-01T00:00:00Z",
+    "hourly": [
+      {"from": "2026-01-01T00:00:00Z", "viewers": 800},
+      {"from": "2026-01-01T01:00:00Z", "viewers": 1200}
+    ]
+  }]
+}
